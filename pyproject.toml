@@ -1,0 +1,28 @@
+[project]
+name = "loresift"
+version = "0.1.0"
+description = "Local Markdown and Obsidian search for AI agents"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = [
+    "markdown-it-py>=3,<5",
+    "PyYAML>=6,<7",
+    "mcp>=1.12,<2",
+]
+
+[project.scripts]
+loresift = "loresift.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/xiongxin1997/loresift"
+Documentation = "https://github.com/xiongxin1997/loresift/tree/main/docs"
+Issues = "https://github.com/xiongxin1997/loresift/issues"
+
+[build-system]
+requires = ["uv_build>=0.9,<0.13"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
